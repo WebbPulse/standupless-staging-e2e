@@ -1,0 +1,1 @@
+STUP-973 bot PR link check
